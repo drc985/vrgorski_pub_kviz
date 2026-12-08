@@ -50,7 +50,7 @@ Kada se odigra novo kolo, dovoljno je otvoriti taj JSON, dodati nove rezultate n
 1. Kloniraj repozitorij
 
 ```bash
-git clone https://github.com/drc985/nesto.git
+git clone https://github.com/drc985/vrgorski_pub_kviz
 ```
 
 2. Instaliraj pakete
@@ -65,4 +65,4 @@ npm install
 npm run dev
 ```
 
-4. Otvori http://lovalhost:3000 u svom pregledniku
+4. Otvori http://localhost:3000 u svom pregledniku
