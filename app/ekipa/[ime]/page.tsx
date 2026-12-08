@@ -40,8 +40,8 @@ export default async function ProfilEkipe({ params }: { params: Promise<{ ime: s
       </Link>
 
       <header className="mb-8 border-b pb-4">
-        <h1 className="text-4xl font-extrabold text-blue-900">{imeEkipe}</h1>
-        <div className="flex gap-6 mt-2 text-gray-700">
+        <h1 className="text-4xl font-extrabold text-foreground">{imeEkipe}</h1>
+        <div className="flex gap-6 mt-2 text-gray-100">
           <p>
             🏅 Trenutno mjesto: <strong>{pozicija}.</strong>
           </p>
@@ -69,7 +69,7 @@ export default async function ProfilEkipe({ params }: { params: Promise<{ ime: s
           </thead>
           <tbody className="divide-y divide-gray-200">
             {povijest.map((r) => (
-              <tr key={r.kolo} className="bg-white hover:bg-gray-50">
+              <tr key={r.kolo} className="bg-white hover:bg-gray-50 text-background">
                 <td className="p-3 font-bold">{r.kolo}</td>
                 <td className="p-3 text-right">{r.prviDioPitanja * 2 + r.prviDioPjesme * 0.5}</td>
                 <td className="p-3 text-right">{r.drugiDioPitanja * 2 + r.drugiDioPjesme * 0.5}</td>

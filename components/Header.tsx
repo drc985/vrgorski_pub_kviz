@@ -66,7 +66,7 @@ export default function Header() {
             Rezultati po kolima
           </Link>
           <Link
-            href="/alternative"
+            href="/alternativa"
             onClick={() => setIsOpen(false)}
             className="hover:text-blue-300"
           >

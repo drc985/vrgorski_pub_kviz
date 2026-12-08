@@ -1,10 +1,10 @@
 @import 'tailwindcss';
 
 @theme {
-    --color-background: #05050d;
-    --color-foreground: #edeef5;
-    --color-navbar-bg: lab(7.00377% 2.25203 -8.90443);
-    --color-table-bg: #0b0c18;
-    --color-link: #8c8fff;
-    --color-table-foreground: #6366f1;
+  --color-background: #05050d;
+  --color-foreground: #edeef5;
+  --color-navbar-bg: lab(7.00377% 2.25203 -8.90443);
+  --color-table-bg: #0b0c18;
+  --color-link: #8c8fff;
+  --color-table-foreground: #6366f1;
 }

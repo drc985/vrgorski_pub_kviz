@@ -44,13 +44,12 @@ export default function Home() {
 
   return (
     <main className="p-8 font-sans max-w-7xl mx-auto">
-      <header className="mb-8 border-b pb-4 flex justify-between items-end">
+      <header className="mb-8 flex justify-between items-end">
         <div>
-          <h1 className="text-foreground mt-2">Službena statistika i poredak nakon {zadnje}. kola</h1>
+          <h1 className="text-foreground mt-2">
+            Službena statistika i poredak nakon {zadnje}. kola
+          </h1>
         </div>
-        <Link href="/zanimljivosti" className="text-blue-600 hover:underline font-medium">
-          Zanimljivosti →
-        </Link>
       </header>
 
       {/* Glavna ljestvica s linkovima na profile */}
@@ -69,7 +68,7 @@ export default function Home() {
           </thead>
           <tbody className="divide-y divide-table-bg">
             {tablica.map((e, i) => (
-              <tr key={e.ekipa} >
+              <tr key={e.ekipa}>
                 <td className="p-2 font-bold">{i + 1}</td>
                 <td className="p-2 font-semibold">
                   <Link
@@ -100,7 +99,7 @@ export default function Home() {
                 <span className="text-lg font-bold text-gray-900">#{i + 1}</span>
                 <Link
                   href={`/ekipa/${encodeURIComponent(e.ekipa)}`}
-                  className="font-bold text-lg text-blue-900"
+                  className="font-bold text-lg text-gray-950"
                 >
                   {e.ekipa}
                 </Link>
@@ -108,7 +107,7 @@ export default function Home() {
               <div className=" text-gray-700 mt-1">{e.odigranihKola} odigranih kola</div>
             </div>
             <div className="text-right">
-              <div className="text-xl font-extrabold text-purple-950">{e.bodoviLiga}</div>
+              <div className="text-xl font-extrabold text-gray-950">{e.bodoviLiga}</div>
               <div className="text-sm text-gray-700 uppercase tracking-wide">Liga bodovi</div>
               <div className="text-xs text-gray-900 mt-1">{e.ukupnoBodova.toFixed(1)} ukupno</div>
             </div>

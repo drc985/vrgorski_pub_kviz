@@ -6,6 +6,7 @@ import {
   tablicaSamoPitanja,
   ovisnostOPjesmama,
   pobjede,
+  zadnjeKolo,
 } from '@/lib/stats';
 import rezultati from '@/data/rezultati.json';
 import type { Rezultat } from '@/lib/types';
@@ -28,14 +29,16 @@ export default function Zanimljivosti() {
   const pitanja = tablicaSamoPitanja(data).slice(0, 5);
   const ovisnost = ovisnostOPjesmama(data).slice(0, 5);
   const pobjedeData = pobjede(data).slice(0, 5);
-
+  const zadnje = zadnjeKolo(data);
   return (
     <main className="p-4 md:p-8 max-w-7xl mx-auto">
       <div className="mb-10 text-center">
         <h1 className="text-3xl md:text-4xl font-extrabold text-foreground mb-2">
           Zanimljivosti iz lige
         </h1>
-        <p className="text-foreground">Statistički biseri i zanimljivosti nakon 5 odigranih kola</p>
+        <p className="text-foreground">
+          Statistički biseri i zanimljivosti dosadašnjih {zadnje} kola
+        </p>
       </div>
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
