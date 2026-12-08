@@ -15,7 +15,7 @@ export default async function Footer() {
 
         <div className="flex items-center gap-4">
           <a
-            href="https://github.com/drc985/vrgorski_pub_kviz"
+            href=" https://github.com/drc985/vrgorski_pub_kviz"
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 hover:text-white transition-colors"
